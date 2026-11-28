@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu - Mohsin Foods</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#fff7ed}
+.navbar{background:#0f5132;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:15px 25px;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.2)}
+.navbar h2{font-size:22px}
+.nav-links a{color:#fff;text-decoration:none;margin-left:18px;font-weight:bold}
+.section{padding:40px 20px;max-width:1000px;margin:auto}
+.section h2{text-align:center;color:#0f5132;margin-bottom:25px;font-size:32px}
+.card{background:#fff;border-radius:15px;padding:20px;margin:15px 0;box-shadow:0 4px 15px rgba(0,0,0,0.1)}
+.card h3{color:#0f5132;margin-bottom:15px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.gallery img{width:100%;height:200px;object-fit:cover;border-radius:12px}
+.gallery p{text-align:center;margin:8px 0;font-weight:bold;color:#0f5132}
+.btn{background:#25D366;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin:8px}
+.btn-orange{background:#ff8c00;color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;display:inline-block;margin:8px}
+.contact{background:#0f5132;color:#fff;text-align:center;padding:40px 20px}
+.footer{background:#0a3d26;color:#fff;text-align:center;padding:20px}
+.fixed-btn{position:fixed;bottom:15px;left:15px;right:15px;background:#25D366;color:#fff;text-align:center;padding:16px;border-radius:30px;font-weight:bold;text-decoration:none;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,0.3);z-index:100}
+@media(max-width:768px){.gallery{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="navbar">
+<h2>Mohsin Foods</h2>
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+<div class="section">
+<h2>Our Menu</h2>
+<div class="card">
+<h3>Rice Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish 27.jpg" alt="Kabuli Pulao"><p>Kabuli Pulao</p></div>
+<div><img src="images/image dish 26.jpg" alt="Chana Mewa Chawal"><p>Chana Mewa Chawal</p></div>
+<div><img src="images/image dish1.jpg" alt="Chicken Biryani"><p>Chicken Biryani</p></div>
+<div><img src="images/image  dish 8.jpg" alt="Aloo Biryani"><p>Aloo Biryani</p></div>
+<div><img src="images/image dish6.jpg" alt="Meethay Chawal"><p>Meethay Chawal</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Chicken Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish11.jpg" alt="White Chicken"><p>White Chicken</p></div>
+<div><img src="images/image dish3.jpg" alt="Chicken Karahi"><p>Chicken Karahi</p></div>
+<div><img src="images/image dish4.jpg" alt="Chicken Jalfrezi"><p>Chicken Jalfrezi</p></div>
+<div><img src="images/image dish5.jpg" alt="Chicken Handi"><p>Chicken Handi</p></div>
+<div><img src="images/image dish 2.jpg" alt="Chicken Roast"><p>Chicken Roast</p></div>
+<div><img src="images/image dish 9.jpg" alt="Chicken Daka"><p>Chicken Daka</p></div>
+<div><img src="images/image dish 10.jpg" alt="Malai Boti"><p>Malai Boti</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Meat Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish7.jpg" alt="White Meat Karahi"><p>White Meat Karahi</p></div>
+<div><img src="images/image dish 12.jpg" alt="Meat Karahi"><p>Meat Karahi</p></div>
+<div><img src="images/image dish 13.jpg" alt="Shinwari Karahi"><p>Shinwari Karahi</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Halwa Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish 15.jpg" alt="Sada Halwa"><p>Sada Halwa</p></div>
+<div><img src="images/image dish 16.jpg" alt="Khoya Wala Halwa"><p>Khoya Wala Halwa</p></div>
+<div><img src="images/image  dish 14.jpg" alt="Chakwali Halwa"><p>Chakwali Halwa</p></div>
+<div><img src="images/image dish 17.jpg" alt="Gajar Ka Halwa"><p>Gajar Ka Halwa</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Kofta Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish 18.jpg" alt="Sada Kofta"><p>Sada Kofta</p></div>
+<div><img src="images/image dish 19.jpg" alt="Nargisi Kofta"><p>Nargisi Kofta</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Other Dishes</h3>
+<div class="gallery">
+<div><img src="images/image dish 20.jpg" alt="Mix Sabzi"><p>Mix Sabzi</p></div>
+<div><img src="images/image dish 21.jpg" alt="Chele Gosht Chawal"><p>Chele Gosht Chawal</p></div>
+<div><img src="images/image dish 22.jpg" alt="Kabab"><p>Kabab</p></div>
+<div><img src="images/image dish 23.jpg" alt="Kheer"><p>Kheer</p></div>
+<div><img src="images/image  dish 24.jpg" alt="Kashmiri Chai"><p>Kashmiri Chai</p></div>
+<div><img src="images/image dish 25.jpg" alt="Kahwa"><p>Kahwa</p></div>    
+</div>
+</div>
+<div style="text-align:center">
+<a class="btn" href="https://wa.me/923339154192?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20place%20an%20order">Order on WhatsApp</a>
+<a class="btn-orange" href="index.html">Back to Home</a>
+</div>
+</div>
+<div class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>WhatsApp: 0333-9154192</p>
+<p>Address: Government High School, Main Bazar, Akora Khattak, Baghbanpura, Akora Khattak</p>
+<a class="btn" href="https://wa.me/923339154192?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20place%20an%20order">Order on WhatsApp</a>
+<div style="margin-top:15px">
+<a class="btn-orange" href="index.html">Back to Home</a>
+<a class="btn-orange" href="menu.html">Back to Menu</a>
+</div>
+</div>
+<div class="footer"><p>Mohsin Foods Cooking Service - 0333-9154192</p></div>
+<a class="fixed-btn" href="https://wa.me/923339154192?text=Assalam%20o%20Alaikum%2C%20I%20want%20to%20place%20an%20order">Order Now on WhatsApp</a>
+</body>
+</html>
